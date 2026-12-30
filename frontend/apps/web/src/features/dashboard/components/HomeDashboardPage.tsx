@@ -9,6 +9,7 @@ import {
   Coins,
   Droplets,
   Flame,
+  Globe,
   Heart,
   Leaf,
   MapPin,
@@ -329,6 +330,35 @@ export default function HomeDashboardPage() {
             })}
           </div>
         </section>
+
+        {/* Prominent Enter Your Virtual World Card */}
+        <Link
+          to="/app/eco-world"
+          className="group relative flex flex-col justify-between gap-3 overflow-hidden rounded-[22px] border border-[#0f6c30]/20 bg-gradient-to-r from-[#0b5a32] via-[#0e6f3b] to-[#138246] p-4 text-white shadow-[0_14px_30px_-14px_rgba(8,76,46,0.45)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_18px_36px_-14px_rgba(8,76,46,0.55)] sm:flex-row sm:items-center sm:px-5"
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-[#7ef053]/20 blur-[32px]"
+          />
+          <div className="relative z-10 flex items-center gap-3.5">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/15 ring-1 ring-white/25 backdrop-blur-sm">
+              <Globe className="h-6 w-6 text-[#ccf7a8]" strokeWidth={2.2} />
+            </span>
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-[#ccf7a8]">
+                Interactive 3D World
+              </p>
+              <h2 className="text-[17px] font-extrabold leading-tight">My EcoWorld</h2>
+              <p className="mt-0.5 text-[12px] text-emerald-100/85">
+                Explore your verified trees, restored river segments, recycling hub &amp; pavilion in 3D.
+              </p>
+            </div>
+          </div>
+          <span className="relative z-10 inline-flex h-10 shrink-0 items-center justify-center gap-1.5 rounded-full bg-[#ccf7a8] px-5 text-[13px] font-extrabold text-[#093b1d] shadow-sm transition-transform group-hover:scale-[1.03]">
+            <span>Enter Your Virtual World</span>
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+          </span>
+        </Link>
 
         {/* Bottom Dual Status Action Cards */}
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

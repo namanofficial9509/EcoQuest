@@ -1,5 +1,5 @@
 import { Link, NavLink } from 'react-router-dom';
-import { Compass, Gift, Home, Plus, Trophy, ClipboardCheck, X } from 'lucide-react';
+import { Compass, Gift, Globe, Home, MessageSquare, Plus, Trophy, ClipboardCheck, X } from 'lucide-react';
 
 interface DashboardSidebarProps {
   mobileOpen: boolean;
@@ -11,6 +11,8 @@ const NAV_ITEMS = [
   { to: '/app/home', label: 'Home', icon: Home },
   { to: '/app/explore', label: 'Explore', icon: Compass },
   { to: '/app/quests', label: 'My Quests', icon: ClipboardCheck },
+  { to: '/app/eco-world', label: 'My EcoWorld', icon: Globe },
+  { to: '/app/community', label: 'Community', icon: MessageSquare },
   { to: '/app/leaderboard', label: 'Leaderboard', icon: Trophy },
   { to: '/app/rewards', label: 'Rewards', icon: Gift },
 ];

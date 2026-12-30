@@ -255,7 +255,7 @@ export default function DashboardTopBar({
                 </p>
               </div>
               <Link
-                to="/app/quests"
+                to="/app/profile"
                 onClick={() => setProfileOpen(false)}
                 className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[13px] font-medium text-[#1b383d] hover:bg-[#effaf2]"
               >
